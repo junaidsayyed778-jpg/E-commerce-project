@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Website</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/twemoji.min.css">
+    <link rel="stylesheet" href="https://fontawesome.com/icons/arrow-right?f=classic&s=solid">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div id="page" class="site">
+        <aside class="side-off desktop-hide">
+            <div class="off-canvas">
+                <div class="canvas-head flexitem">
+                    <div class="logo"><a href="/"><span class="circle">.Store</span></a></div>
+                    <a href="#" class="t-close flexcenter">
+                        <i class="fa-solid fa-xmark"></i>
+                    </a>
+
+
+                </div>
+                <div class="departments"></div>
+                <nav></nav>
+                <div class="thetop-nav"></div>
+            </div>
+        </aside>
+        <header>
+            <!--header-->
+            <div class="header-top mobile-hide">
+                <div class="container">
+                    <div class="wrapper flexitem">
+                        <div class="left">
+                            <ul class="flexitem main-links">
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Features Products</a></li>
+                                <li><a href="#">Wishlists</a></li>
+                            </ul>
+                        </div>
+                        <div class="right">
+                            <ul class="flexitem">
+                                <li class="main-links">
+                                <li><a href="">SingUp</a></li>
+                                <li><a href="">My Acount</a></li>
+                                <li><a href="">Order Tracking</a></li>
+                                <li><a href="">USD <span class="icon-small"><i
+                                                class="fa-solid fa-arrow-down"></i></span></a>
+                                    <ul>
+                                        <li class="current"><a href="#">USD</a></li>
+                                        <li><a href="#">EUR</a></li>
+                                        <li><a href="#">GBP</a></li>
+                                        <li><a href="#">IDR</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="">English <span class="icon-small"><i
+                                                class="fa-solid fa-arrow-down"></i></span></a>
+                                    <ul>
+                                        <li class="current"><a href="#">English</a></li>
+                                        <li><a href="#">German</a></li>
+                                        <li><a href="#">Spanish</a></li>
+                                        <li><a href="#">Arabic</a></li>
+                                    </ul>
+                                </li>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Header-top-->
+            <div class="header-nav">
+                <div class="container">
+                    <div class="wrapper flexitem">
+                        <a href="#" class="trigger desktop-hide">
+                            <i class="fa-solid fa-bars"></i>
+                        </a>
+
+                        <div class="left flexitem">
+                            <div class="logo"><a href="/"><span class="circle">.Store</span></a></div>
+                            <nav class="mobile-hide">
+                                <ul class="flexitem second-links">
+                                    <li><a href="#">Home</a></li>
+                                    <li><a href="#">Shop</a></li>
+                                    <li class="has-child">
+                                        <a href="#">Women
+                                            <div class="icon-small"><i class="fa-solid fa-arrow-down"></i></div>
+                                        </a>
+                                        <div class="mega container">
+                                            <div class="wrapper">
+                                                <div class="flexcol">
+                                                    <div class="row">
+                                                        <h4>Women Clothing</h4>
+                                                        <ul>
+                                                            <li><a href="#">Dresses </a></li>
+                                                            <li><a href="#">Top & Tees</a></li>
+                                                            <li><a href="#">Jackets & Coats</a></li>
+                                                            <li><a href="#">Pants & Capris</a></li>
+                                                            <li><a href="#">Sweaters</a></li>
+                                                            <li><a href="#">Costumes</a></li>
+                                                            <li><a href="#">Hoodies & sweatshirts</a></li>
+                                                            <li><a href="#">pajamas & Robes</a></li>
+                                                            <li><a href="#">Shorts</a></li>
+                                                            <li><a href="#">Swimmers</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="flexcol">
+                                                    <div class="row">
+                                                        <h4>Jeweleries</h4>
+                                                        <ul>
+                                                            <li><a href="#">Accessories</a></li>
+                                                            <li><a href="#">Bags & purse</a></li>
+                                                            <li><a href="#">Neckless</a></li>
+                                                            <li><a href="#">Earings</a></li>
+                                                            <li><a href="#">Bracelate</a></li>
+                                                            <li><a href="#">Body Jewelary</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="flexcol">
+                                                    <div class="row">
+                                                        <h4>Beauty</h4>
+                                                        <ul>
+                                                            <li><a href="#">Bath Accessories</a></li>
+                                                            <li><a href="#">Makeup & Cosmetics</a></li>
+                                                            <li><a href="#">Skin Care</a></li>
+                                                            <li><a href="#">Hair Care</a></li>
+                                                            <li><a href="#">Essential Oil</a></li>
+                                                            <li><a href="">Fragrance</a></li>
+                                                            <li><a href="#">Soaps & Bath Bombs</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="flexcol">
+                                                    <div class="row">
+                                                        <h4>Women Brand</h4>
+                                                        <ul>
+                                                            <li><a href="#">Nike</a></li>
+                                                            <li><a href="#">Louis Vuitton</a></li>
+                                                            <li><a href="#">Hermas</a></li>
+                                                            <li><a href="#">Gucci</a></li>
+                                                            <li><a href="#">Zalonda</a></li>
+                                                            <li><a href="#">Zara</a></li>
+                                                            <li><a href="#">H&M</a></li>
+                                                            <li><a href="#">Carlier</a></li>
+                                                            <li><a href="#">Chanel</a></li>
+                                                            <li><a href="#">Harley</a></li>
+                                                        </ul>
+                                                        <a href="#" class="view-all">View all brands <i
+                                                                class="fa-thin fa-arrow-right"></i></a>
+                                                    </div>
+                                                </div>
+                                                <div class="flexcol product">
+                                                    <div class="row">
+                                                        <div class="media">
+                                                            <div class="thumbnail object-cover">
+                                                                <a href="#">
+                                                                    <img src="images/apparel4.jpg" alt="">
+                                                                </a>
+                                                            </div>
+                                                            <div class="text-content">
+                                                                <h4>Most Wanted</h4>
+                                                                <a href="" class="primary-button">Order Now</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                    </li>
+
+                                    <li><a href="#">Men</a></li>
+                                    <li><a href="#">Sports
+                                            <div class="fly-item">New!</div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <div class="right">
+                            <ul class="flexitem second-links">
+                                <li class="mobile-hide"><a href="#">
+                                        <div class="icon-large">
+                                            <i class="fa-regular fa-heart"></i>
+                                            <div class="fly-item"><span class="item-number">0</span></div>
+                                        </div>
+                                    </a></li>
+                                <li><a href="" class="iscart">
+                                        <div class="icon-large">
+
+                                            <div class="fly-item"><span class="item-number">0</span></div>
+
+                                            <i class="fa-solid fa-cart-shopping"></i>
+                                        </div>
+                                        <div class="icon-text">
+                                            <div class="mini-text">Total</div>
+                                            <div class="cart-total">0.00$</div>
+                                        </div>
+                                    </a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="header-main mobile-hide">
+                <div class="container">
+                    <div class="wrapper flexitem">
+                        <div class="left">
+                            <div class="dpt-cat">
+                                <div class="dpt-head">
+                                    <div class="main-text">All Department</div>
+                                    <div class="mini-text mobile-hide">Total 1059 Products</div>
+                                    <a href="" class="dpt-trigger mobile-hide">
+                                        <i class="fa-thin fa-lines-leaning"></i>
+                                    </a>
+                                </div>
+                                <div class="dpt-menu">
+                                    <ul class="second links">
+                                        <li class="has-child beauty">
+                                            <a href="">
+                                                <div class="icon-large"><i class="fa-regular fa-face-smile"></i>
+                                                </div>
+                                                Beauty
+                                                <div class="icon-small"><i class="fa-solid fa-arrow-right"
+                                                        style="opacity:0.5;"></i></div>
+                                            </a>
+                                            <ul>
+                                                <li><a href="#">Makeup</a></li>
+                                                <li><a href="#">Skin Care</a></li>
+                                                <li><a href="#">Hair Care</a></li>
+                                                <li><a href="#">Fragrance</a></li>
+                                                <li><a href="#">Foot & Hand Care</a></li>
+                                                <li><a href="#">Tools & Accessories</a></li>
+                                                <li><a href="#">Shave & Hair Removal</a></li>
+                                                <li><a href="#">Personal Care</a></li>
+                                            </ul>
+                                        </li>
+                                        <li class="has-child electronics">
+                                            <a href="">
+                                                <div class="icon-large"><i class="fab fa-bluetooth"></i>
+                                                </div>
+
+                                                Electronics
+                                                <div class="icon-small"><i class="fa-solid fa-arrow-right"
+                                                        style="opacity:0.5;"></i></div>
+                                            </a>
+                                            <ul>
+                                                <li><a href="#">Camera</a></li>
+                                                <li><a href="#">Cell Phones</a></li>
+                                                <li><a href="#">Computers</a></li>
+                                                <li><a href="#">GPS & Nevigation</a></li>
+                                                <li><a href="#">Headphones</a></li>
+                                                <li><a href="#">Home Audios</a></li>
+                                                <li><a href="#">Television</a></li>
+                                                <li><a href="#">Video Projector</a></li>
+                                                <li><a href="#">Wearable Technology </a></li>
+                                            </ul>
+                                        </li>
+                                        <li class="has-child fashion">
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-shirt"
+                                                        style="font-size:30px;"></i>
+                                                </div>
+                                                Women's Fashion
+                                                <div class="icon-small"><i class="fa-solid fa-arrow-right"
+                                                        style="opacity:0.5;"></i></div>
+                                            </a>
+                                            <ul>
+                                                <li><a href="#">Clothings</a></li>
+                                                <li><a href="#">Shoes</a></li>
+                                                <li><a href="#">Jewelary</a></li>
+                                                <li><a href="#">Watches</a></li>
+                                                <li><a href="#">Handbags</a></li>
+                                                <li><a href="#">Accessories</a></li>
+
+                                            </ul>
+                                        </li>
+                                        <li>
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-user-tie"></i>
+                                                </div> Men's Fashion
+
+                                                <!--<div class="icon-small"><i class="fa-solid fa-arrow-right" style="opacity:0.5;"></i></div>-->
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-person"
+                                                        style="font-size:32px;"></i>
+                                                </div> Boy's Fashion
+
+                                                <!--<div class="icon-small"><i class="fa-solid fa-arrow-right" style="opacity:0.5;"></i></div>-->
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-person-dress"
+                                                        style="font-size:32px;"></i>
+                                                </div> Girl's Fashion
+
+                                                <!--<div class="icon-small"><i class="fa-solid fa-arrow-right" style="opacity:0.5;"></i></div>-->
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-heart"
+                                                        style="font-size:32px;"></i>
+                                                </div> Health & Household
+
+                                                <!--<div class="icon-small"><i class="fa-solid fa-arrow-right" style="opacity:0.5;"></i></div>-->
+                                            </a>
+                                        </li>
+                                        <li class="has-child homekit">
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-home"
+                                                        style="font-size:32px;"></i>
+                                                </div> Home & Kitchen
+
+                                                <div class="icon-small"><i class="fa-solid fa-arrow-right"
+                                                        style="opacity:0.5;"></i></div>
+                                            </a>
+                                            <div class="mega">
+                                                <div class="flexcol">
+                                                    <div class="row">
+                                                        <h4><a href="#">Kitchen & Dinning</a></h4>
+                                                        <ul>
+                                                            <li><a href="#">Kitchen</a></li>
+                                                            <li><a href="#">Dinning Room</a></li>
+                                                            <li><a href="#">Pantry</a></li>
+                                                            <li><a href="#">Great Room</a></li>
+                                                            <li><a href="#">Breakfast Nook</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="row">
+                                                        <h4><a href="#">Living</a></h4>
+                                                        <ul>
+                                                            <li><a href="#">Living Room</a></li>
+                                                            <li><a href="#">Family Room</a></li>
+                                                            <li><a href="#">Sun Room</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="flexcol">
+                                                    <div class="row">
+                                                        <h4><a href="#">Bed & Bath</a></h4>
+                                                        <ul>
+                                                            <li><a href="#">Bathroom</a></li>
+                                                            <li><a href="#">Powder Room</a></li>
+                                                            <li><a href="#">Bedroom</a></li>
+                                                            <li><a href="#">Storage & Closet</a></li>
+                                                            <li><a href="#">Baby & Kids</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="row">
+                                                        <h4><a href="#">Utility</a></h4>
+                                                        <ul>
+                                                            <li><a href="#">Laundry</a></li>
+                                                            <li><a href="#">Garage</a></li>
+                                                            <li><a href="#">Mudroom</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="flexcol">
+                                                    <div class="row">
+                                                        <h4><a href="#">Outdoors</a></h4>
+                                                        <ul>
+                                                            <li><a href="#">Landscape</a></li>
+                                                            <li><a href="#">Patio</a></li>
+                                                            <li><a href="#">deck</a></li>
+                                                            <li><a href="#">Pool</a></li>
+                                                            <li><a href="#">Backyuard</a></li>
+                                                            <li><a href="#">porch</a></li>
+                                                            <li><a href="#">Extrarier</a></li>
+                                                            <li><a href="#">Outdoor Kitchen</a></li>
+                                                            <li><a href="#">Front Yuard</a></li>
+                                                            <li><a href="#">Driveway</a></li>
+                                                            <li><a href="#">Poolhouse</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                        </li>
+                                        <li class="has-child homekit">
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-paw"
+                                                        style="font-size:32px;"></i>
+                                                </div> Pet Supplies
+
+                                                <!--<div class="icon-small"><i class="fa-solid fa-arrow-right" style="opacity:0.5;"></i></div>-->
+                                            </a>
+                                        </li>
+                                        <li class="has-child homekit">
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-futbol"
+                                                        style="font-size:32px;"></i>
+                                                </div> Sports
+
+                                                <!--<div class="icon-small"><i class="fa-solid fa-arrow-right" style="opacity:0.5;"></i></div>-->
+                                            </a>
+                                        </li>
+                                        <li class="has-child homekit">
+                                            <a href="">
+                                                <div class="icon-large"><i class="fas fa-award"
+                                                        style="font-size:32px; "></i>
+                                                </div> Best Seller
+
+                                                <!-- <div class="icon-small"><i class="fa-solid fa-arrow-right" style="opacity:0.5;"></i></div>-->
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="right">
+                            <div class="search-box">
+                                <form action="" class="search">
+                                    <span class="icon-large"><i class="fa fa-search"></i></span>
+                                    <input type="search" placeholder="Search For Products">
+                                    <button type="submit">Search</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <!--main-->
+            <div class="slider">
+                <div class="container">
+                    <div class="wrapper">
+                        <div class="myslider swiper">
+                            <div class="swiper-wrapper">
+
+
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="item">
+                                            <div class="image object-cover"> <img src="images/slider0.jpg" alt="">
+                                            </div>
+                                            <div class="text-content flexcol">
+                                                <h4>Shoes Fashion</h4>
+                                                <h2><span>Come and Get it!</span><br><span>Brand New Shoes</span></h2>
+                                                <a href="" class="primary-button">Shop Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--slider-->
+
+            <div class="brands">
+                <div class="container">
+                    <div class="wrapper flexitem">
+                        <div class="item">
+                            <a href="#"><img src="images/zara.png" alt="">
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img src="images/samsung.png" alt="">
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img src="images/oppo.png" alt="">
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img src="images/asus.png" alt="">
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img src="images/hurley.png" alt="">
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img src="images/dng.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--brands-->
+
+            <div class="trending">
+                <div class="container">
+                    <div class="wrapper">
+                        <div class="sectop flexitem">
+                            <h2><span class="circle"><span></span>Trending Products</span></h2>
+                        </div>
+                        <div class="column">
+                            <div class="flexwrap">
+                                <div class="row products big">
+                                    <div class="item">
+                                        <div class="offer">
+                                            <p>Offer ends at</p>
+                                            <ul class="flexcenter">
+                                                <li>1</li>
+                                                <li>15</li>
+                                                <li>27</li>
+                                                <li>60</li>
+                                            </ul>
+                                        </div>
+                                        <div class="media">
+                                            <div class="image">
+                                                <a href="#">
+                                                    <img src="images/apparel4.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle fleccenter"><span>31%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="rating">
+                                                <div class="stars"></div>
+                                                <span class="mini-text">(2,248)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Happy Salled Womens Summer Boho
+                                                    Floral</a></h3>
+                                            <div class="price">
+                                                <span class="current">$129.99</span>
+                                                <span class="normal mini-text">$189.99</span>
+                                            </div>
+                                            <div class="stock mini-text">
+                                                <div class="qty">
+                                                    <span>stock:<strong class="qty-available">107</strong></span>
+                                                    <span>sold:<strong class="qty-sold">3,459</strong></span>
+                                                </div>
+                                                <div class="bar">
+                                                    <div class="available"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row products mini">
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/apparel3.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>32%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <div class="stars"></div>
+                                                <span class="mini-text">(2,486)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Black Women's Coat Dress</a></h3>
+                                            <div class="price">
+                                                <span class="current">$129.99</span>
+                                                <span class="normal mini-text">$189.99</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>2975 sold</p>
+                                                <p>Free Shipping</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/apparel1.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>25%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <div class="stars"></div>
+                                                <span class="mini-text">(1,999)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Under Armour Men's Tech</a></h3>
+                                            <div class="price">
+                                                <span class="current">$56.50</span>
+                                                <span class="normal mini-text">$75.50</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>2584 sold</p>
+                                                <p>Free Shipping</p>
+                                                <p class="stock-danger">Stock: 7 left!</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/home1.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>37%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <div class="stars"></div>
+                                                <span class="mini-text">(1,599)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Vocanda Velvet Sofa Couch, Mid Center</a>
+                                            </h3>
+                                            <div class="price">
+                                                <span class="current">$469.50</span>
+                                                <span class="normal mini-text">$755.50</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>2584 sold</p>
+                                                <p>Free Shipping</p>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/electronic3.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>20%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <div class="stars"></div>
+                                                <span class="mini-text">(1,411)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Wireless Headphones Over Ear,
+                                                    Bluetooth</a></h3>
+                                            <div class="price">
+                                                <span class="current">$99.99</span>
+                                                <span class="normal mini-text">$125.99</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>1843 sold</p>
+                                                <p>Free Shipping</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row products mini">
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/shoe1-1.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>32%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <span class="mini-text">(2,486)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Men Slip On Shoes Casual with Arch
+                                                    Support Insoles</a></h3>
+                                            <div class="price">
+                                                <span class="current">$129.99</span>
+                                                <span class="normal mini-text">$189.99</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>2975 sold</p>
+                                                <p>Free Shipping</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/apparel2.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>17%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <span class="mini-text"></span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Women's Lightwieght Knit Hoodie
+                                                    Sweater</a></h3>
+                                            <div class="price">
+                                                <span class="current">$37.99</span>
+                                                <span class="normal mini-text">$45.99</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>1257 sold</p>
+                                                <p>Free Shipping</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/home2.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>17%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <span class="mini-text">(994)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Dimmable Celling Light Modern</a></h3>
+                                            <div class="price">
+                                                <span class="current">$129.99</span>
+                                                <span class="normal mini-text">$189.99</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>2975 sold</p>
+                                                <p>Free Shipping</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="item">
+
+                                        <div class="media">
+                                            <div class="thumbnail object-cover">
+                                                <a href="#">
+                                                    <img src="images/home3.jpg" alt="">
+                                                </a>
+                                            </div>
+                                            <div class="hoverable">
+                                                <ul>
+                                                    <li class="active"><a href=""><i
+                                                                class="fa-regular fa-heart"></i></a></li>
+                                                    <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                    <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="discount circle flexcenter"><span>18%</span></div>
+
+                                        </div>
+                                        <div class="content">
+                                            <div class="stars">
+                                                <span class="mini-text">(553)</span>
+                                            </div>
+                                            <h3 class="main-links"><a href="#">Modern Storage Cabinet with Door</a></h3>
+                                            <div class="price">
+                                                <span class="current">$129.99</span>
+                                                <span class="normal mini-text">$159.99</span>
+                                            </div>
+                                            <div class="mini-text">
+                                                <p>758 sold</p>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--trending-->
+            <div class="features">
+                <div class="container">
+                    <div class="wrapper">
+                        <div class="column">
+                            <div class="sectop flexitem">
+                                <h2>
+                                    <span class="circle"><span></span>Featured Products</span>
+                                </h2>
+                                <div class="second-links">
+                                    <a href="" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <div class="products main flexwrap side">
+                                <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/apparel1.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle fleccenter"><span>25%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="rating">
+                                            <div class="stars"></div>
+                                            <span class="mini-text">(1,955)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Under Armour Men's Tech</a></h3>
+                                        <div class="price">
+                                            <span class="current">$56.99</span>
+                                            <span class="normal mini-text">$75.99</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/apparel2.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle flexcenter"><span>17%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="stars">
+                                            <span class="mini-text">(994)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Women's Lightwieght Knit Hoodie
+                                                Sweater</a></h3>
+                                        <div class="price">
+                                            <span class="current">$37.99</span>
+                                            <span class="normal mini-text">$45.99</span>
+                                        </div>
+
+                                        <div class="footer">
+                                            <ul class="mini-text">
+                                                <li>Polyester,Cotton</li>
+                                                <li>Pull on closure</li>
+                                                <li>Fashion Personality</li>
+
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="bg-hover"></div>
+                                </div>
+                                <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/apparel3.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle flexcenter"><span>32%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="stars">
+                                            <div class="stars"></div>
+                                            <span class="mini-text">(2,486)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Black Women's Coat Dress</a></h3>
+                                        <div class="price">
+                                            <span class="current">$129.99</span>
+                                            <span class="normal mini-text">$189.99</span>
+                                        </div>
+                                        <div class="footer">
+                                            <ul class="mini-text">
+                                                <li>65% Polyester, 35% Cotton</li>
+                                                <li>Imported</li>
+                                                <li>Machine Wash</li>
+
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="bg-hover"></div>
+                                </div>
+                                <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/shoe1-1.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle flexcenter"><span>32%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="stars">
+                                            <div class="stars"></div>
+                                            <span class="mini-text">(2,486)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Men Slip On Shoes Sacual with Architecture</a></h3>
+                                        <div class="price">
+                                            <span class="current">$129.99</span>
+                                            <span class="normal mini-text">$109.99</span>
+                                        </div>
+                                        <div class="mini-text">
+                                            <p>2975 sold</p>
+                                            <p>Free Shipping</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/apparel4.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle flexcenter"><span>17%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="stars">
+                                            <div class="stars"></div>
+                                            <span class="mini-text">(2,486)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Black Women's Coat Dress</a></h3>
+                                        <div class="price">
+                                            <span class="current">$129.99</span>
+                                            <span class="normal mini-text">$189.99</span>
+                                        </div>
+                                        <div class="mini-text">
+                                            <p>2975 sold</p>
+                                            <p>Free Shipping</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/shoe4.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle flexcenter"><span>24%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="stars">
+                                            <div class="stars"></div>
+                                            <span class="mini-text">(2,486)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Womens Summer Tosca Shoes</a></h3>
+                                        <div class="price">
+                                            <span class="current">$104.99</span>
+                                            <span class="normal mini-text">$189.99</span>
+                                        </div>
+                                        <div class="mini-text">
+                                           
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/shoe2.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle flexcenter"><span>24%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="stars">
+                                            <div class="stars"></div>
+                                            <span class="mini-text">(2,486)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Sketchers Women's Go Joy Walking Shoe Sneaker'</a></h3>
+                                        <div class="price">
+                                            <span class="current">$104.99</span>
+                                            <span class="normal mini-text">$189.99</span>
+                                        </div>
+                                        <div class="mini-text">
+                                           
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="item">
+
+                                    <div class="media">
+                                        <div class="thumbnail object-cover">
+                                            <a href="#">
+                                                <img src="images/shoe3.jpg" alt="">
+                                            </a>
+                                        </div>
+                                        <div class="hoverable">
+                                            <ul>
+                                                <li class="active"><a href=""><i class="fa-regular fa-heart"></i></a>
+                                                </li>
+                                                <li><a href=""><i class="fas fa-eye"></i> </a></li>
+                                                <li><a href=""><i class="fas fa-shuffle"></i></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="discount circle flexcenter"><span>24%</span></div>
+
+                                    </div>
+                                    <div class="content">
+                                        <div class="stars">
+                                            <div class="stars"></div>
+                                            <span class="mini-text">(106)</span>
+                                        </div>
+                                        <h3 class="main-links"><a href="#">Walking Shoe Sneaker Womens</a></h3>
+                                        <div class="price">
+                                            <span class="current">$139.99</span>
+                                            <span class="normal mini-text">$189.99</span>
+                                        </div>
+                                        <div class="mini-text">
+                                           
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Features Products-->
+
+            <div class="banners">
+                <div class="container">
+                    <div class="wrapper">
+                    <div class="coloumn">
+                        <div class="banner flexwrap">
+                            <div class="row">
+                                <div class="item">
+                                <div class="image">
+                                    <img src="images/banner1.jpg" alt="">
+                                </div>
+                                <div class="text-content flexcol">
+                                    <h4>Brutal Sale!</h4>
+                                    <h3><span>Get the deal in here</span><br>Living Room Chair</h3>
+                                    <a href="#" class="a primary-button">Shop now</a>
+                                </div>
+                                <a href="#" class="over-link"></a>
+                            </div>
+                            </div>
+                             <div class="row">
+                                <div class="item get-gray">
+                                <div class="image">
+                                    <img src="images/banner2.jpg" alt="">
+                                </div>
+                                <div class="text-content flexcol">
+                                    <h4>Brutal Sale!</h4>
+                                    <h3><span>Discount everyday</span><br> Office Outfit</h3>
+                                    <a href="#" class="a primary-button">Shop now</a>
+                                </div>
+                                <a href="#" class="over-link"></a>
+                            </div>
+                            </div>
+                        </div>
+                        <!--banners-->
+
+                        <div class="product-categories flexwrap">
+                            <div class="row">
+                                <div class="item">
+                                    <div class="image">
+                                        <img src="images/procat1.jpg" alt="">
+                                    </div>
+                                    <div class="content mini-links">
+                                        <h4>Beauty</h4>
+                                        <ul class="flexcol">
+                                            <li><a href="#"></a>Makeup</li>
+                                            <li><a href="#"></a>Skin Care</li>
+                                            <li><a href="#"></a>Hair Care</li>
+                                            <li><a href="#"></a>Fragrance</li>
+                                            <li><a href="#"></a>Foot & Hand Care</li>
+                                        
+                                        </ul>
+                                    </div>
+                                    <div class="second-links">
+                                        <a href="#" class="view-all">view-all<i class="fa-solid fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="row">
+                                <div class="item">
+                                    <div class="image">
+                                        <img src="images/procat2.jpg" alt="">
+                                    </div>
+                                    <div class="content mini-links">
+                                        <h4>Gadgets</h4>
+                                        <ul class="flexcol">
+                                            <li><a href="#"></a>Camera</li>
+                                            <li><a href="#"></a>Cell Phones</li>
+                                            <li><a href="#"></a>Computers</li>
+                                            <li><a href="#"></a>GPS & Navigation</li>
+                                            <li><a href="#"></a>Headphones</li>
+                                        
+                                        </ul>
+                                    </div>
+                                    <div class="second-links">
+                                        <a href="#" class="view-all">view-all<i class="fa-solid fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="row">
+                                <div class="item">
+                                    <div class="image">
+                                        <img src="images/procat3.jpg" alt="">
+                                    </div>
+                                    <div class="content mini-links">
+                                        <h4>Kitchen</h4>
+                                        <ul class="flexcol">
+                                            <li><a href="#"></a>Kitchen</li>
+                                            <li><a href="#"></a>Dinning Room</li>
+                                            <li><a href="#"></a>Pantry</li>
+                                            <li><a href="#"></a>Greet Room</li>
+                                            <li><a href="#"></a>Breakfast Nook</li>
+                                        
+                                        </ul>
+                                    </div>
+                                    <div class="second-links">
+                                        <a href="#" class="view-all">view-all<i class="fa-solid fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+           <div class="newsletter">
+            <div class="container">
+                <div class="box">
+                    <div class="content">
+                        <h3>Join Our Newsletter </h3>
+                        <p>Get E-mail updates our latest shop and <strong>special offers!</strong></p>
+                    </div>
+                    <form action="" class="search">
+                        <span class="icon-large"><i class="fa-solid fa-envelope"></i>
+</span>
+                        <input type="mail" placeholder="Your email address" required>
+                        <button type="submit">Sing up</button>
+                    </form>
+                </div>
+            </div>
+           </div>
+           <!--newsletter-->
+
+        
+           <div class="widgets">
+            <div class="container">
+                <div class="wrapper">
+                    <div class="flexwrap">
+                        <div class="row">
+                            <div class="item mini-links">
+                                <h4>Help & Contact</h4>
+                                <ul class="flexcol">
+                                    <li><a href="#">Your Acount</a></li>
+                                    <li><a href="#">Your Order</a></li>
+                                    <li><a href="#">Shipping Rates</a></li>
+                                    <li><a href="#">Returns</a></li>
+                                    <li><a href="#">Assistant</a></li>
+                                    <li><a href="#">Help</a></li>
+                                    <li><a href="#">Conatct us</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="item mini-links">
+                                <h4>Product Categories</h4>
+                                <ul class="flexcol">
+                                    <li><a href="#">Beauty</a></li>
+                                    <li><a href="#">Electronics</a></li>
+                                    <li><a href="#">Women's Fashion</a></li>
+                                    <li><a href="#">Men's Fashion</a></li>
+                                    <li><a href="#">Girl's Fashion</a></li>
+                                    <li><a href="#">Boy's Fashion</a></li>
+                                    <li><a href="#">Health & Households</a></li>
+                                    <li><a href="#">Home & Kitchen </a></li>
+                                    <li><a href="#">Pet Supplies </a></li>
+                                    <li><a href="#">Sports </a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="item mini-links">
+                                <h4>Payment Info</h4>
+                                <ul class="flexcol">
+                                    <li><a href="#">Bussiness Card</a></li>
+                                    <li><a href="#">Shop with Points</a></li>
+                                    <li><a href="#">Reload Your Balance</a></li>
+                                    <li><a href="#">Paypal</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="item mini-links">
+                                <h4>About us</h4>
+                                <ul class="flexcol">
+                                    <li><a href="#">Company Info</a></li>
+                                    <li><a href="#">News</a></li>
+                                    <li><a href="#">Investors</a></li>
+                                    <li><a href="#">Careers</a></li>
+                                    <li><a href="#">Policies</a></li>
+                                    <li><a href="#">Customer Reviews</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           </div>
+           <!--widgets-->
+
+           <div class="footer-info container">
+            <div class="wrapper">
+                <div class="flexcol">
+                    <div class="logo">
+                        <a href="#"><span class="circle"></span>.Store</a>
+                    </div>
+                    <div class="socials">
+                      
+                            <ul class="flexitem">
+                            <li><a href="#"><i class="bx bxl-twitter"></i></a></li>
+                            <li><a href="#"><i class="bx bxl-facebook"></i></a></li>
+                            <li><a href="#"><i class="bx bxl-instagram"></i></a></li>
+                            <li><a href="#"><i class="bx bxl-linkedin"></i></a></li>
+                            <li><a href="#"><i class="bx bxl-youtube"></i></a></li>
+        
+                            </ul>
+                        
+                    </div>
+                   <p class="mini-text">© 2025 Junaid Sayyed. All rights reserved.</p>
+
+                </div>
+            </div>
+           </div>
+
+        </footer>
+         <!--foooter-->
+
+         <div class="menu-bottom desktop-hide">
+            <div class="container">
+                <div class="wrapper">
+                    <nav>
+                        <ul class="flexitem">
+                            <li>
+                                <a href="#">
+                                    <i class="fa-solid fa-chart-line"></i> 
+                                    <span>Trending</span>
+                                </a>
+                            </li>
+                             <li>
+                                <a href="#">
+                                    <i class="fa-solid fa-user"></i>    
+                                    <span>Acount</span>
+                                </a>
+                            </li>
+                             <li>
+                                <a href="#">
+                                    <i class="fa-regular fa-heart"></i> 
+                                    <span>Wishlist</span>
+                                </a>
+                            </li>
+                             <li>
+                                <a href="#0" class="t-search">
+                                    <i class="fa-solid fa-magnifying-glass"></i> 
+                                    <span>Search</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#0">
+                                    <i class="fa-solid fa-cart-plus"></i> 
+                                    <span>Cart</span>
+                                    <div class="fly-item">
+                                        <span class="item-number">0</span>
+                                    </div>
+                                </a>
+                            </li>
+                            
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+         </div>
+         <!--menu button-->
+
+         <div class="search-bottom desktop-hide">
+            <div class="conatiner">
+                <div class="wrapper">
+                    <form action="" class="search">
+                        <a href="" class="t-close search-close flexcenter"><i class="fa-solid fa-xmark"></i></a>
+                        <span class="icon-large"><i class="fa-solid fa-magnifying-glass"></i></span>
+                        <input type="search" placeholder="your email address" required>
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+         </div>
+         <!--search button-->
+        
+
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
